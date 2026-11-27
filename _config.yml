@@ -1,0 +1,20 @@
+title: Taaltrucs
+description: Kritische vragen bij woorden die meer verhullen dan ze verklaren.
+url: "https://taaltrucs.nl"
+baseurl: ""
+lang: nl
+markdown: kramdown
+collections:
+  termen:
+    output: true
+    permalink: /:name/
+defaults:
+  - scope:
+      path: ""
+      type: termen
+    values:
+      layout: term
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

@@ -1,0 +1,45 @@
+---
+layout: default
+---
+<article>
+  <section class="detail-hero">
+    <div class="wrap detail-wrap">
+      <a class="back" href="{{ '/' | relative_url }}#termen"><span aria-hidden="true">←</span> Alle termen</a>
+      <p class="eyebrow">De term ontleed <span class="eyebrow-line"></span> {{ page.category | escape }}</p>
+      <h1>{{ page.title | escape }}<span class="period">.</span></h1>
+      <p class="detail-lead">{{ page.summary | escape }}</p>
+    </div>
+  </section>
+  <div class="wrap article-grid">
+    <div class="article-main">
+      <section class="comparison" aria-label="Betekenis en alternatief">
+        <div class="compare-panel compare-said">
+          <p class="panel-label">Wat wordt er gezegd?</p>
+          <p>{{ page.claim | escape }}</p>
+        </div>
+        <div class="compare-panel compare-asked">
+          <p class="panel-label">Wat is de onderliggende vraag?</p>
+          <p>{{ page.reframe | escape }}</p>
+        </div>
+      </section>
+      <div class="prose">{{ content }}</div>
+      <aside class="question-callout">
+        <p class="panel-label">Vraag die je kunt stellen</p>
+        <p>“{{ page.question | escape }}”</p>
+      </aside>
+      <a class="next-link" href="{{ '/' | relative_url }}#termen">← Bekijk andere taaltrucs</a>
+    </div>
+    <aside class="article-aside" aria-label="Over deze term">
+      <div class="aside-card">
+        <span class="tiny-label">In het kort</span>
+        <p>Een woord kan een situatie beschrijven, zonder de oorzaak te verklaren.</p>
+        <span class="tiny-label">Thema</span>
+        <p>{{ page.category | escape }}</p>
+        <span class="tiny-label">Ook relevant</span>
+        <div class="tag-row">
+          {% for tag in page.tags %}<span class="tag">{{ tag | escape }}</span>{% endfor %}
+        </div>
+      </div>
+    </aside>
+  </div>
+</article>

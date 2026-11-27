@@ -1,0 +1,66 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="wrap hero-wrap">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Een woordenboek met een bijsluiter</p>
+      <h1>Mooie woorden.<br><span class="emphasis">Lastige vragen.</span></h1>
+      <p class="hero-intro">Personeelstekort. Marktconform salaris. Efficiëntieslag. Sommige termen klinken als een verklaring, maar roepen juist nieuwe vragen op.</p>
+      <a class="hero-cta" href="#termen">Ontdek de termen <span aria-hidden="true">↘</span></a>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="art-card art-front">“Er is een<br><em>personeels-</em><br>tekort.”</div>
+      <div class="art-card art-back">Of is er een<br><em>plannings-</em><br>probleem?</div>
+      <span class="art-spark">✳</span>
+    </div>
+  </div>
+</section>
+<section class="intro-strip">
+  <div class="wrap strip-inner">
+    <span class="strip-label">Hoe het werkt</span>
+    <p><strong>01</strong> Lees de term. <strong>02</strong> Bekijk wat er níét wordt gezegd. <strong>03</strong> Stel de betere vraag.</p>
+  </div>
+</section>
+<section class="browse wrap" id="termen">
+  <div class="browse-head">
+    <div>
+      <p class="eyebrow">Het overzicht</p>
+      <h2>Woorden onder de loep<span class="period">.</span></h2>
+      <p>Geen automatische ontmaskering. Wel een kritischere blik op de woorden die we dagelijks gebruiken.</p>
+    </div>
+    <span class="count-pill">{{ site.termen | size }} termen</span>
+  </div>
+  <div class="search-wrap">
+    <label class="search-label" for="zoekterm">Zoek op term of onderwerp</label>
+    <div class="search-box">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m15.5 15.5 4.7 4.7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <input id="zoekterm" type="search" autocomplete="off" placeholder="Bijvoorbeeld: personeelstekort">
+      <span class="search-key" aria-hidden="true">/</span>
+    </div>
+    <p id="zoekstatus" class="search-status" role="status" aria-live="polite"></p>
+  </div>
+  <ul class="term-list" id="term-list">
+    {% assign sorted_terms = site.termen | sort: 'title' %}
+    {% for term in sorted_terms %}
+    <li class="term-item" data-search="{{ term.title | downcase | escape }} {{ term.summary | downcase | escape }} {{ term.category | downcase | escape }} {{ term.tags | join: ' ' | downcase | escape }}">
+      <a class="term-card" href="{{ term.url | relative_url }}">
+        <span class="term-left">
+          <span class="term-category">{{ term.category | escape }}</span>
+          <span class="term-name">{{ term.title | escape }}</span>
+          <span class="term-summary">{{ term.summary | escape }}</span>
+        </span>
+        <span class="term-arrow" aria-hidden="true">↗</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+  <p id="no-results" class="no-results" hidden>Geen termen gevonden. Probeer een ander woord.</p>
+</section>
+<section class="bottom-callout">
+  <div class="wrap bottom-inner">
+    <span aria-hidden="true" class="quote-mark">“</span>
+    <p>Een term is nog geen verklaring.</p>
+    <a href="{{ '/over/' | relative_url }}">Wat is Taaltrucs? <span aria-hidden="true">↗</span></a>
+  </div>
+</section>

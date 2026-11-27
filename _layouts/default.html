@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#f8f5ed">
+    {% assign page_title = page.title | default: site.title %}
+    <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
+    <meta name="description" content="{{ page.summary | default: site.description | escape }}">
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="{{ page_title | escape }}{% if page.title %} · {{ site.title | escape }}{% endif %}">
+    <meta property="og:description" content="{{ page.summary | default: site.description | escape }}">
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/styles.css' | relative_url }}">
+  </head>
+  <body>
+    <a class="skip-link" href="#inhoud">Ga naar de inhoud</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="{{ '/' | relative_url }}" aria-label="Taaltrucs, naar startpagina">
+          <span class="brand-mark" aria-hidden="true">T<span class="brand-dot">.</span></span>
+          <span>taaltrucs<span class="brand-domain">.nl</span></span>
+        </a>
+        <nav class="nav" aria-label="Hoofdnavigatie">
+          <a href="{{ '/' | relative_url }}#termen">Alle termen</a>
+          <a href="{{ '/over/' | relative_url }}">Over</a>
+        </nav>
+      </div>
+    </header>
+    <main id="inhoud">{{ content }}</main>
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p><strong>Taaltrucs.</strong> Kijk voorbij het woord.</p>
+        <p>Een term is niet automatisch onwaar. De uitleg erachter verdient wel vragen.</p>
+      </div>
+    </footer>
+    <script src="{{ '/assets/search.js' | relative_url }}" defer></script>
+  </body>
+</html>
