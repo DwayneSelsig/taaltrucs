@@ -1,7 +1,7 @@
 title: Taaltrucs
 description: Kritische vragen bij woorden die meer verhullen dan ze verklaren.
-url: "https://taaltrucs.nl"
-baseurl: ""
+url: "https://dwayneselsig.github.io"
+baseurl: "/taaltrucs"
 lang: nl
 markdown: kramdown
 collections:
