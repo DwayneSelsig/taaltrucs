@@ -11,6 +11,7 @@ Maak een nieuw Markdown-bestand in `_termen/`, bijvoorbeeld `geen-budget.md`:
 title: Geen budget
 category: Managementtaal
 summary: Budget is een keuze binnen grenzen. Waar gaat het wel naartoe?
+conclusion: "Geen budget betekent vaak dat iets anders voorrang krijgt."
 claim: "Daar is geen budget voor."
 reframe: "Is het onmogelijk, of heeft iets anders voorrang?"
 question: "Welke prioriteiten zijn gesteld, en wie heeft die afweging gemaakt?"
@@ -25,6 +26,8 @@ Korte uitleg in gewone taal.
 
 De concrete vraag die je hieraan kunt verbinden.
 ```
+
+De conclusie bij `conclusion` verschijnt in de zijbalk onder **In het kort**. Gebruik hiervoor een korte conclusie die door de tekst wordt gedragen.
 
 Commit het bestand. De term verschijnt op de homepage en op `https://taaltrucs.nl/geen-budget/`.
 

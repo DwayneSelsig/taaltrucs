@@ -2,6 +2,7 @@
 title: "Aardbeiensmaak"
 category: "Voeding"
 summary: "Een product met aardbeismaak of vanillesmaak hoeft geen aardbeien of vanille te bevatten. Wat vertelt zo'n smaaknaam eigenlijk?"
+conclusion: "Bij *...smaak* is het genoemde ingrediënt niet verplicht. De smaak wel."
 claim: "Het product smaakt naar het genoemde ingrediënt."
 reframe: "De smaak kan aanwezig zijn zonder het ingrediënt zelf."
 question: "Zit het genoemde ingrediënt erin, of alleen de smaak ervan?"
@@ -59,5 +60,3 @@ De verpakking toont verse aardbeien, de productnaam belooft aardbeismaak en de i
 Het woord *smaak* is daarbij een nuttige toevoeging. Het waarschuwt de oplettende consument dat het genoemde ingrediënt kan ontbreken. Tegelijk kan de fabrikant de aantrekkingskracht van dat ingrediënt blijven gebruiken.
 
 En terwijl de afbeelding van het fruit de aandacht trekt, moet de consument zelf uitzoeken hoeveel ervan daadwerkelijk in het product zit.
-
-**Kortom:** Bij *...smaak* is het genoemde ingrediënt niet verplicht. De smaak wel.

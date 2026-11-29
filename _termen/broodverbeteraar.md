@@ -2,6 +2,7 @@
 title: "Broodverbeteraar"
 category: "Voeding"
 summary: "Broodverbeteraars maken brood luchtiger, zachter of gemakkelijker te produceren. Maar voor wie is dat eigenlijk een verbetering?"
+conclusion: "Met een broodverbeteraar kan de bakker zijn brood gemakkelijker produceren. Of jij er ook beter brood door krijgt, hangt af van wat er precies wordt verbeterd."
 claim: "Een broodverbeteraar maakt brood beter."
 reframe: "Wat het productieproces verbetert, maakt het brood niet automatisch lekkerder of gezonder."
 question: "Wat wordt er precies verbeterd, en wie heeft daar voordeel van?"
@@ -68,5 +69,3 @@ Dat zijn begrijpelijke doelen. Sommige voordelen komen ook de consument ten goed
 Maar smaak en voedingswaarde zijn andere eigenschappen. Een groter, luchtiger of langer houdbaar brood is niet automatisch lekkerder of gezonder.
 
 Het woord *broodverbeteraar* vertelt wat de fabrikant met een ingrediënt wil bereiken, maar niet wat de consument eraan heeft.
-
-**Kortom:** met een broodverbeteraar kan de bakker zijn brood gemakkelijker produceren. Of jij er ook beter brood door krijgt, hangt af van wat er precies wordt verbeterd.

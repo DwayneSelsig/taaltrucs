@@ -2,6 +2,7 @@
 title: We zijn één familie
 category: Werk & cultuur
 summary: Een warme uitspraak die ook verwachtingen kan verhullen.
+conclusion: "Een hecht team is waardevol, maar vervangt geen duidelijke arbeidsvoorwaarden."
 claim: "Bij ons zijn we één grote familie."
 reframe: "Is er een prettige werkcultuur, of wordt persoonlijke loyaliteit verwacht buiten normale werkafspraken?"
 question: "Hoe gaan jullie om met grenzen, overwerk en kritiek van medewerkers?"

@@ -42,7 +42,7 @@ layout: default
     <aside class="article-aside" aria-label="Over deze term">
       <div class="aside-card">
         <span class="tiny-label">In het kort</span>
-        <p>Een woord kan een situatie beschrijven, zonder de oorzaak te verklaren.</p>
+        {{ page.conclusion | markdownify }}
         <span class="tiny-label">Thema</span>
         <p>{{ page.category | escape }}</p>
         <span class="tiny-label">Ook relevant</span>

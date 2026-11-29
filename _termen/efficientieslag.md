@@ -2,6 +2,7 @@
 title: Efficiëntieslag
 category: Managementtaal
 summary: Klinkt als slimmer werken. Maar wordt het werk ook echt minder?
+conclusion: "Een efficiëntieslag zegt pas iets als duidelijk is welk werk verandert en wat dat oplevert."
 claim: "We gaan een efficiëntieslag maken."
 reframe: "Welk werk verdwijnt, welke processtappen veranderen en hoe meten we het resultaat?"
 question: "Hoeveel tijd besparen we aantoonbaar, en welke werkzaamheden stoppen we als die besparing uitblijft?"

@@ -2,6 +2,7 @@
 title: "Gemodificeerd zetmeel"
 category: "Voeding"
 summary: "Gemodificeerd zetmeel klinkt als een kostbaar ingrediënt, maar kan fabrikanten juist helpen goedkoper te produceren."
+conclusion: "Gemodificeerd zetmeel klinkt als een kostbare verbetering, maar kan ervoor zorgen dat een fabrikant meer goedkoop water en minder dure ingrediënten gebruikt. Of dat ook is gebeurd, lees je niet op de verpakking."
 claim: "Het woord 'gemodificeerd' klinkt technisch, ingewikkeld en duur."
 reframe: "Gemodificeerd zetmeel kan fabrikanten helpen om duurdere ingrediënten deels te vervangen door goedkoop water."
 question: "Is het zetmeel toegevoegd om het product te verbeteren, of om op duurdere ingrediënten te besparen?"

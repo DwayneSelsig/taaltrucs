@@ -2,6 +2,7 @@
 title: "[BEGRIP]"
 category: "[CATEGORIE]"
 summary: "[KORTE, NEUTRALE SAMENVATTING VAN HET BEGRIP EN DE INTERESSANTE VRAAG]"
+conclusion: "[SLUIT AF MET ÉÉN HELDERE, EVENTUEEL DROOGKOMISCHE CONCLUSIE DIE DOOR DE TEKST WORDT GEDRAGEN. VERSCHIJNT IN DE ZIJBALK.]"
 claim: "[WAT ER LETTERLIJK WORDT GEZEGD OF GESUGGEREERD]"
 reframe: "[EEN ALTERNATIEVE LEZING OF KRITISCHE HERFORMULERING]"
 question: "[DE BELANGRIJKSTE VRAAG DIE DE LEZER KAN STELLEN]"
@@ -44,4 +45,3 @@ REDACTIONELE INSTRUCTIE VOOR EEN LLM (niet zichtbaar op de website)
 
 [Leg concreet uit waarom de woordkeuze of formulering opmerkelijk is. Wat wordt gesuggereerd, versimpeld of buiten beeld gelaten? Als er geen taaltruc blijkt te zijn, zeg dat dan.]
 
-**Kortom:** [Sluit af met één heldere, eventueel droogkomische conclusie die door de tekst wordt gedragen.]

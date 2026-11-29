@@ -2,6 +2,7 @@
 title: Personeelstekort
 category: Werk & organisatie
 summary: Er zijn te weinig mensen voor het werk. Maar waardoor komt dat?
+conclusion: "Soms een arbeidsmarktprobleem, soms een managementprobleem en vaak een combinatie. Het verschil doet ertoe."
 claim: "We hebben te weinig personeel."
 reframe: "Is er te weinig personeel, of hebben we meer werk gepland dan we kunnen uitvoeren?"
 question: "Welk deel van het tekort komt door de arbeidsmarkt, en welk deel door onze eigen keuzes in planning, beloning en prioriteiten?"
@@ -25,5 +26,3 @@ Er zijn óók echte arbeidsmarktkrapte en specialistische tekorten die een werkg
 ## Waar zit de taaltruc?
 
 Wanneer *personeelstekort* wordt gebruikt als eindconclusie, lijkt het alsof de oorzaak volledig buiten de organisatie ligt. Terwijl planning, salaris en prioriteiten deels door het management worden bepaald.
-
-**Kortom:** soms een arbeidsmarktprobleem, soms een managementprobleem en vaak een combinatie. Het verschil doet ertoe.

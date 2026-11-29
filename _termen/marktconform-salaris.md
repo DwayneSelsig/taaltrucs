@@ -2,6 +2,7 @@
 title: Marktconform salaris
 category: Werk & organisatie
 summary: Klinkt aantrekkelijk, maar zegt zonder bedrag of schaal verrassend weinig.
+conclusion: "Zonder salarisrange en duidelijke vergelijking zegt marktconform weinig over wat je verdient."
 claim: "Wij bieden een marktconform salaris."
 reframe: "Op welke markt is dit salaris gebaseerd, en wat is de concrete salarisrange?"
 question: "Welke salarisbandbreedte hoort bij deze vacature, en op basis van welke vergelijking noemen jullie die marktconform?"
