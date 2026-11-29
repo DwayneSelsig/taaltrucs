@@ -27,6 +27,16 @@ layout: default
         <p class="panel-label">Vraag die je kunt stellen</p>
         <p>“{{ page.question | escape }}”</p>
       </aside>
+      {% if page.sources and page.sources.size > 0 %}
+      <section class="prose sources" aria-labelledby="sources-heading">
+        <h2 id="sources-heading">Bronnen</h2>
+        <ul>
+          {% for source in page.sources %}
+          <li><a href="{{ source.url | escape }}">{{ source.title | escape }}</a>{% if source.description %} — {{ source.description | escape }}{% endif %}</li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endif %}
       <a class="next-link" href="{{ '/' | relative_url }}#termen">← Bekijk andere taaltrucs</a>
     </div>
     <aside class="article-aside" aria-label="Over deze term">

@@ -16,5 +16,6 @@ defaults:
       layout: term
 exclude:
   - README.md
+  - taaltrucs-term-sjabloon.md
   - Gemfile
   - Gemfile.lock

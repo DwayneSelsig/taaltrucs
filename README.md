@@ -2,34 +2,6 @@
 
 Een kleine, snelle website voor kritische duidingen van woorden zoals **personeelstekort** en **marktconform salaris**.
 
-- Website: `https://taaltrucs.nl`
-- Elke term krijgt automatisch een URL zoals `/personeelstekort/`
-- Geen database, betaalde hosting of JavaScript-framework nodig.
-- Nieuwe termen voeg je toe als Markdown-bestand; GitHub Pages bouwt de website met Jekyll.
-
-## Publiceren via GitHub Pages
-
-1. Maak een **openbare** GitHub-repository, bijv. `taaltrucs`.
-2. Upload **de inhoud** van deze map naar de hoofdmap van de repository. Dus `_config.yml` en `index.html` moeten direct in de repository-root staan.
-3. Ga in GitHub naar **Settings → Pages → Build and deployment**.
-4. Kies **Deploy from a branch**, `main`, `/(root)` en sla op. GitHub Pages verwerkt de Jekyll-bestanden automatisch.
-5. Ga in dezelfde Pages-instellingen naar **Custom domain** en stel `taaltrucs.nl` in (het bestand `CNAME` is al aanwezig).
-6. Maak bij de DNS-beheerder van `taaltrucs.nl` de volgende records aan:
-
-   | Type | Naam | Waarde |
-   | --- | --- | --- |
-   | A | @ | 185.199.108.153 |
-   | A | @ | 185.199.109.153 |
-   | A | @ | 185.199.110.153 |
-   | A | @ | 185.199.111.153 |
-   | CNAME | www | dwayneselsig.github.io |
-
-   Gebruik de waarde `@` voor het hoofddomein voor zover je DNS-provider die notatie gebruikt. Verwijder conflicterende A/AAAA/CNAME-records voor dezelfde hosts; laat bestaande MX/TXT-records voor e-mail met rust.
-
-7. Zodra het certificaat beschikbaar is, zet **Enforce HTTPS** aan in Settings → Pages. DNS-wijzigingen en HTTPS-provisioning kunnen tijd kosten.
-
-> GitHub heeft exacte en actuele instructies: https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site
-
 ## Term toevoegen
 
 Maak een nieuw Markdown-bestand in `_termen/`, bijvoorbeeld `geen-budget.md`:
@@ -57,6 +29,19 @@ De concrete vraag die je hieraan kunt verbinden.
 Commit het bestand. De term verschijnt op de homepage en op `https://taaltrucs.nl/geen-budget/`.
 
 Let op: het **bestand** bepaalt het URL-gedeelte achter de slash. Gebruik kleine letters en streepjes.
+
+### Bronnen toevoegen
+
+Voeg eventueel een lijst met bronnen toe aan de metadata tussen de `---` bovenaan een termbestand:
+
+```yaml
+sources:
+  - title: Titel van het onderzoek
+    url: https://voorbeeld.nl/onderzoek
+    description: Toelichting op de relevante bevinding
+```
+
+Elke bron heeft een titel en URL; `description` is optioneel. De bronnen verschijnen onderaan de termpagina. Zonder bronnen verschijnt er geen bronnenlijst. Verwijs bij een specifieke bewering ook rechtstreeks in de tekst naar de betreffende bron, bijvoorbeeld: `Volgens [het onderzoek](https://voorbeeld.nl/onderzoek) ...`. Gebruik echte, controleerbare URL's en controleer of de bron de bewering ondersteunt.
 
 ## Tekst of vormgeving wijzigen
 
